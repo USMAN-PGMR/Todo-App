@@ -1,0 +1,70 @@
+//---------- animation button---------
+.my-animation {
+  // width: 200px;
+  // height: 200px;
+  // background-color: red;
+  animation: myAnimation 2s infinite;
+
+  @keyframes myAnimation {
+    0% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.2);
+      opacity: 0.5;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+}
+// ------simple animation
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.content {
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+
+
+// background gradient
+.gradiant{
+    background-color: #879bf1;
+    background-image: linear-gradient(160deg, #879bf1 0%, #c8b6ff 100%);
+  
+  
+   
+  }
+//   navbar
+.gradianText{
+  // color: "#e9ecef, #adb5bd";
+    background: -webkit-linear-gradient(#feffff, #5a5d61);
+    // text-shadow: 1px 1px 2px (#e9ecef, #adb5bd) ;
+    
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  
+  
+   
+  }
+
+//   footer
+.gradianTextFt{
+    background: -webkit-linear-gradient(#e9ecef, #606263);
+    
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  
+  
+   
+  }

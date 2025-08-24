@@ -1,0 +1,31 @@
+.linkCustom{
+    a{
+        color: white;
+    }
+    a:hover{
+        color: black;
+    }
+    
+}
+
+
+// ------logout
+.linkCustom1 {
+    a{
+        color: rgb(247, 66, 66);
+    }
+    a:hover{
+        color:#d90429;
+    }
+}
+
+
+// focus -
+.nav-link:focus {
+    // outline: none;
+    box-shadow: none;
+  }
+
+
+
+

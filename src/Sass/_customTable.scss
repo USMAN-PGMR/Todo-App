@@ -1,0 +1,25 @@
+// customise  table----------
+.custom-table {
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 5%;
+  }
+  
+  .custom-table th{
+    padding: 13px 8px;
+    text-align: left;
+    border-bottom: 1px solid #8b8989;
+    // color: azure;
+    // border-radius: 5%;
+  }
+  .custom-table td {
+    // border-top: 1px solid #d8d2d2;
+    border-bottom: 1px solid #d8d2d2;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  .custom-table th {
+    background-color: #dfdede;
+    // color: white;
+  }

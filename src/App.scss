@@ -1,0 +1,25 @@
+@import './Sass/bootstrap';
+@import './Sass/sidebar';
+@import './Sass/login';
+@import './Sass/liabraries';
+@import './Sass/addNew';
+@import './Sass/frontHome';
+@import './Sass/loader';
+@import './Sass/customTable';
+@import './Sass/nopage404';
+
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+main {
+    flex: 1 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      // border: 1px solid red;
+      // background-color: #f1faee;
+  }
